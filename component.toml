@@ -1,0 +1,45 @@
+schema_version = 1
+core_version = 1
+id = "personas"
+description = "magiに任意で追加する人格プロンプト集"
+kind = "external-pack"
+version = "1.0.0"
+default_enabled = false
+requires = []
+tests = []
+
+[[assets]]
+id = "aramaki"
+type = "persona"
+source = "aramaki.md"
+targets = ["runtime"]
+
+[[assets]]
+id = "implementer"
+type = "persona"
+source = "implementer.md"
+targets = ["runtime"]
+
+[[assets]]
+id = "plain"
+type = "persona"
+source = "plain.md"
+targets = ["runtime"]
+
+[[assets]]
+id = "reviewer"
+type = "persona"
+source = "reviewer.md"
+targets = ["runtime"]
+
+[[assets]]
+id = "tachikoma"
+type = "persona"
+source = "tachikoma.md"
+targets = ["runtime"]
+
+[requirements]
+commands = []
+platforms = []
+network = []
+credentials = []
